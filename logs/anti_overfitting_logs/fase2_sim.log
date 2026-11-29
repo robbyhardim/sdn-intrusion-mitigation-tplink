@@ -1,0 +1,20 @@
+========================================================================
+FASE 2: SIMULASI HARNESS HARDENED (HARD NEGATIVES S0b/S0c + 10 SEEDS)
+========================================================================
+Seed  42 done.
+Seed 101 done.
+Seed 202 done.
+Seed 303 done.
+Seed 404 done.
+Seed 505 done.
+Seed 606 done.
+Seed 707 done.
+Seed 808 done.
+Seed 909 done.
+
+RINGKASAN 10 SEED (MEAN +/- STDDEV):
+  Original_RF_Robust          | Prec=100.00±0.00% | RecS1=100.0± 0.0% | RecS2=  0.0± 0.0% | F1-Mac=60.00±0.00% | FPR= 0.00±0.00% | S2Conf=0.000±0.000
+  Regularized_RF_Robust       | Prec=100.00±0.00% | RecS1=100.0± 0.0% | RecS2= 54.0± 6.8% | F1-Mac=86.54±2.36% | FPR= 0.00±0.00% | S2Conf=0.720±0.040
+  Reg_Calibrated_RF_Robust    | Prec=100.00±0.00% | RecS1=100.0± 0.0% | RecS2=  0.0± 0.0% | F1-Mac=60.00±0.00% | FPR= 0.00±0.00% | S2Conf=0.000±0.000
+  Combined_Simple_Heuristics  | Prec=67.20±2.57% | RecS1=100.0± 0.0% | RecS2=100.0± 0.0% | F1-Mac=76.58±2.64% | FPR=49.00±5.45% | S2Conf=0.000±0.000
+Saved Fase 2 logs to D:\OneDrive\0.ABOUT S2 Robby\TUGAS\SDN\final-vm\Source_Code\..\Data_dan_Log\anti_overfitting_logs

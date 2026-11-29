@@ -1,0 +1,45 @@
+========================================================================
+FASE 1: PELATIHAN ULANG ANTI-OVERFITTING (ROBUST 18 FITUR)
+========================================================================
+Loaded Monday-WorkingHours: 50000 rows, 100 blocks
+Loaded Tuesday-WorkingHours: 445909 rows, 892 blocks
+Loaded Friday-WorkingHours-Afternoon-PortScan: 286467 rows, 573 blocks
+Loaded Wednesday-workingHours: 50000 rows, 100 blocks
+Loaded Thursday-WorkingHours-Morning-WebAttacks: 50000 rows, 100 blocks
+Loaded Thursday-WorkingHours-Afternoon-Infilteration: 50000 rows, 100 blocks
+Loaded Friday-WorkingHours-Morning: 50000 rows, 100 blocks
+Duplicates dropped: 982376 -> 159744 (dropped 822632)
+Class counts after dedup: {'benign': 158951, 'bruteforce': 759, 'portscan': 34}
+Unique block groups: 1722
+Outer Group Split: Train=119807 ({'benign': 119214, 'bruteforce': 568, 'portscan': 25}), Test=39937 ({'benign': 39737, 'bruteforce': 191, 'portscan': 9}), Group overlap=0
+Best regularized params: {'n_estimators': 100, 'min_samples_split': 10, 'min_samples_leaf': 5, 'max_features': 'sqrt', 'max_depth': 8} | Group-CV F1-macro: 73.55%
+
+[Regularized RF] Train Macro-F1: 73.67% | Test Macro-F1: 70.13% | Train-Test Gap: +3.54%
+Test Classification Report (Regularized RF):
+              precision    recall  f1-score   support
+
+      benign     0.9997    0.9984    0.9991     39737
+  bruteforce     0.9246    0.9634    0.9436       191
+    portscan     0.0943    0.5556    0.1613         9
+
+    accuracy                         0.9981     39937
+   macro avg     0.6729    0.8391    0.7013     39937
+weighted avg     0.9992    0.9981    0.9986     39937
+
+[Unregularized RF on same Group Split] Train Macro-F1: 95.31% | Test Macro-F1: 78.07% | Train-Test Gap: +17.24%
+
+[Regularized + Isotonic Calibrated RF] Train Macro-F1: 75.01% | Test Macro-F1: 76.32% | Train-Test Gap: -1.31%
+Test Classification Report (Regularized + Calibrated RF):
+              precision    recall  f1-score   support
+
+      benign     0.9995    0.9997    0.9996     39737
+  bruteforce     0.9944    0.9215    0.9565       191
+    portscan     0.2667    0.4444    0.3333         9
+
+    accuracy                         0.9992     39937
+   macro avg     0.7535    0.7885    0.7632     39937
+weighted avg     0.9993    0.9992    0.9992     39937
+
+Saved: D:\OneDrive\0.ABOUT S2 Robby\TUGAS\SDN\final-vm\Models\rf_model_robust_reg.joblib
+Saved: D:\OneDrive\0.ABOUT S2 Robby\TUGAS\SDN\final-vm\Models\rf_model_robust_reg_cal.joblib
+Fase 1 completed in 95.58 s.

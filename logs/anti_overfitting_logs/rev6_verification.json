@@ -1,0 +1,221 @@
+{
+  "R6_insdn_total_rows": 205167,
+  "R6_insdn_all_labels": {
+    "DDoS": 73529,
+    "Normal": 68424,
+    "Probe": 61757,
+    "DoS": 1145,
+    "BFA": 295,
+    "U2R": 17
+  },
+  "R1_n_probe_wins": 40,
+  "R1_n_bfa_wins": 4,
+  "R1_full_k": {
+    "5": {
+      "tp_all": 44,
+      "tp_probe": 40,
+      "tp_bfa": 4,
+      "fp": 392,
+      "rec_all": 100.0,
+      "rec_probe": 100.0,
+      "rec_bfa": 100.0,
+      "fpr": 6.45,
+      "prec": 10.09,
+      "f1": 18.33
+    },
+    "10": {
+      "tp_all": 43,
+      "tp_probe": 39,
+      "tp_bfa": 4,
+      "fp": 146,
+      "rec_all": 97.73,
+      "rec_probe": 97.5,
+      "rec_bfa": 100.0,
+      "fpr": 2.4,
+      "prec": 22.75,
+      "f1": 36.91
+    },
+    "20": {
+      "tp_all": 42,
+      "tp_probe": 38,
+      "tp_bfa": 4,
+      "fp": 41,
+      "rec_all": 95.45,
+      "rec_probe": 95.0,
+      "rec_bfa": 100.0,
+      "fpr": 0.68,
+      "prec": 50.6,
+      "f1": 66.14
+    },
+    "30": {
+      "tp_all": 42,
+      "tp_probe": 38,
+      "tp_bfa": 4,
+      "fp": 25,
+      "rec_all": 95.45,
+      "rec_probe": 95.0,
+      "rec_bfa": 100.0,
+      "fpr": 0.41,
+      "prec": 62.69,
+      "f1": 75.68
+    },
+    "50": {
+      "tp_all": 40,
+      "tp_probe": 38,
+      "tp_bfa": 2,
+      "fp": 5,
+      "rec_all": 90.91,
+      "rec_probe": 95.0,
+      "rec_bfa": 50.0,
+      "fpr": 0.08,
+      "prec": 88.89,
+      "f1": 89.89
+    }
+  },
+  "R1_split_50_50": {
+    "5": {
+      "cal": {
+        "tp": 22,
+        "fn": 0,
+        "fp": 286,
+        "tn": 2751,
+        "rec": 100.0,
+        "fpr": 9.42,
+        "prec": 7.14,
+        "f1": 13.33
+      },
+      "test": {
+        "tp": 22,
+        "fn": 0,
+        "fp": 106,
+        "tn": 2931,
+        "rec": 100.0,
+        "fpr": 3.49,
+        "prec": 17.19,
+        "f1": 29.33
+      }
+    },
+    "10": {
+      "cal": {
+        "tp": 21,
+        "fn": 1,
+        "fp": 125,
+        "tn": 2912,
+        "rec": 95.45,
+        "fpr": 4.12,
+        "prec": 14.38,
+        "f1": 25.0
+      },
+      "test": {
+        "tp": 22,
+        "fn": 0,
+        "fp": 21,
+        "tn": 3016,
+        "rec": 100.0,
+        "fpr": 0.69,
+        "prec": 51.16,
+        "f1": 67.69
+      }
+    },
+    "20": {
+      "cal": {
+        "tp": 20,
+        "fn": 2,
+        "fp": 36,
+        "tn": 3001,
+        "rec": 90.91,
+        "fpr": 1.19,
+        "prec": 35.71,
+        "f1": 51.28
+      },
+      "test": {
+        "tp": 22,
+        "fn": 0,
+        "fp": 5,
+        "tn": 3032,
+        "rec": 100.0,
+        "fpr": 0.16,
+        "prec": 81.48,
+        "f1": 89.8
+      }
+    },
+    "30": {
+      "cal": {
+        "tp": 20,
+        "fn": 2,
+        "fp": 23,
+        "tn": 3014,
+        "rec": 90.91,
+        "fpr": 0.76,
+        "prec": 46.51,
+        "f1": 61.54
+      },
+      "test": {
+        "tp": 22,
+        "fn": 0,
+        "fp": 2,
+        "tn": 3035,
+        "rec": 100.0,
+        "fpr": 0.07,
+        "prec": 91.67,
+        "f1": 95.65
+      }
+    },
+    "50": {
+      "cal": {
+        "tp": 20,
+        "fn": 2,
+        "fp": 5,
+        "tn": 3032,
+        "rec": 90.91,
+        "fpr": 0.16,
+        "prec": 80.0,
+        "f1": 85.11
+      },
+      "test": {
+        "tp": 20,
+        "fn": 2,
+        "fp": 0,
+        "tn": 3037,
+        "rec": 90.91,
+        "fpr": 0.0,
+        "prec": 100.0,
+        "f1": 95.24
+      }
+    }
+  },
+  "R4_ablation": {
+    "Unregularized_NoJitter": {
+      "train_macro_f1": 95.31,
+      "test_macro_f1": 78.07,
+      "gap": 17.24,
+      "test_f1_benign": 99.97,
+      "test_f1_bruteforce": 96.14,
+      "test_f1_portscan": 38.1
+    },
+    "JitterOnly_Unpruned": {
+      "train_macro_f1": 91.27,
+      "test_macro_f1": 78.33,
+      "gap": 12.93,
+      "test_f1_benign": 99.96,
+      "test_f1_bruteforce": 95.04,
+      "test_f1_portscan": 40.0
+    },
+    "PruningOnly_NoJitter": {
+      "train_macro_f1": 75.64,
+      "test_macro_f1": 71.35,
+      "gap": 4.29,
+      "test_f1_benign": 99.91,
+      "test_f1_bruteforce": 95.67,
+      "test_f1_portscan": 18.46
+    },
+    "Combined_Pruning_Plus_Jitter": {
+      "train_macro_f1": 73.67,
+      "test_macro_f1": 70.13,
+      "gap": 3.54,
+      "test_f1_benign": 99.91,
+      "test_f1_bruteforce": 94.36,
+      "test_f1_portscan": 16.13
+    }
+  }
+}

@@ -1,0 +1,25 @@
+========================================================================
+FASE 3: VALIDASI ZERO-SHOT PADA DATASET INSDN (TANPA RETRAINING)
+========================================================================
+Filtered InSDN rows: 130476 | Class counts: {'benign': 68424, 'portscan': 61757, 'bruteforce': 295}
+Unique (Src IP, 2s-window) groups: 6120
+
+--- Original_RF_Robust ---
+  [Flow-Level] Macro-F1=24.74% | Binary Attack Prec=75.18%, Rec=42.07%, F1=53.95%, FPR=12.59%
+    Per-class Recall: benign=87.41%, portscan=0.07%, bruteforce=65.76%
+  [Host-Window (W=2s, K>=5, theta=0.50)] Active Atk Windows=44, Benign Windows=6074
+    TP=5, FN=39, FP=204, TN=5870 | Prec=2.39%, Rec=11.36%, F1=3.95%, FPR=3.36%
+
+--- Regularized_RF_Robust ---
+  [Flow-Level] Macro-F1=48.79% | Binary Attack Prec=86.44%, Rec=99.96%, F1=92.71%, FPR=14.22%
+    Per-class Recall: benign=85.78%, portscan=41.96%, bruteforce=32.88%
+  [Host-Window (W=2s, K>=5, theta=0.50)] Active Atk Windows=44, Benign Windows=6074
+    TP=44, FN=0, FP=392, TN=5682 | Prec=10.09%, Rec=100.00%, F1=18.33%, FPR=6.45%
+
+--- Reg_Calibrated_RF_Robust ---
+  [Flow-Level] Macro-F1=42.26% | Binary Attack Prec=75.58%, Rec=42.03%, F1=54.02%, FPR=12.32%
+    Per-class Recall: benign=87.68%, portscan=41.91%, bruteforce=0.00%
+  [Host-Window (W=2s, K>=5, theta=0.50)] Active Atk Windows=44, Benign Windows=6074
+    TP=39, FN=5, FP=372, TN=5702 | Prec=9.49%, Rec=88.64%, F1=17.14%, FPR=6.12%
+
+Saved Fase 3 logs to D:\OneDrive\0.ABOUT S2 Robby\TUGAS\SDN\final-vm\Source_Code\..\Data_dan_Log\anti_overfitting_logs

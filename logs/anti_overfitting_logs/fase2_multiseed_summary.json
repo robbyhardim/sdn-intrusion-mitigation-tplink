@@ -1,0 +1,154 @@
+{
+  "Original_RF_Robust": {
+    "precision": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s1": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s2": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "recall_total": {
+      "mean": 50.0,
+      "std": 0.0
+    },
+    "f1_attack": {
+      "mean": 66.67,
+      "std": 0.0
+    },
+    "f1_macro": {
+      "mean": 60.0,
+      "std": 0.0
+    },
+    "fpr": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_mean": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_std": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "Regularized_RF_Robust": {
+    "precision": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s1": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s2": {
+      "mean": 54.0,
+      "std": 6.81
+    },
+    "recall_total": {
+      "mean": 77.0,
+      "std": 3.41
+    },
+    "f1_attack": {
+      "mean": 86.97,
+      "std": 2.17
+    },
+    "f1_macro": {
+      "mean": 86.54,
+      "std": 2.36
+    },
+    "fpr": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_mean": {
+      "mean": 0.72,
+      "std": 0.01
+    },
+    "s2_conf_std": {
+      "mean": 0.04,
+      "std": 0.01
+    }
+  },
+  "Reg_Calibrated_RF_Robust": {
+    "precision": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s1": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s2": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "recall_total": {
+      "mean": 50.0,
+      "std": 0.0
+    },
+    "f1_attack": {
+      "mean": 66.67,
+      "std": 0.0
+    },
+    "f1_macro": {
+      "mean": 60.0,
+      "std": 0.0
+    },
+    "fpr": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_mean": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_std": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "Combined_Simple_Heuristics": {
+    "precision": {
+      "mean": 67.2,
+      "std": 2.57
+    },
+    "recall_s1": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_s2": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "recall_total": {
+      "mean": 100.0,
+      "std": 0.0
+    },
+    "f1_attack": {
+      "mean": 80.36,
+      "std": 1.81
+    },
+    "f1_macro": {
+      "mean": 76.58,
+      "std": 2.64
+    },
+    "fpr": {
+      "mean": 49.0,
+      "std": 5.45
+    },
+    "s2_conf_mean": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "s2_conf_std": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  }
+}

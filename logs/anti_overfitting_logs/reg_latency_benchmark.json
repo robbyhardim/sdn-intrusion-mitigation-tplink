@@ -1,0 +1,30 @@
+{
+  "model_file": "rf_model_robust_reg.joblib",
+  "params": {
+    "n_estimators": 100,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "max_depth": 8
+  },
+  "single_process_n_jobs_1": {
+    "n_jobs": 1,
+    "n_runs": 300,
+    "mean_ms": 8.4,
+    "median_ms": 8.4,
+    "std_ms": 0.7,
+    "min_ms": 7.2,
+    "max_ms": 13.8,
+    "p95_ms": 9.2
+  },
+  "multi_thread_n_jobs_minus1": {
+    "n_jobs": -1,
+    "n_runs": 300,
+    "mean_ms": 29.3,
+    "median_ms": 27.6,
+    "std_ms": 6.6,
+    "min_ms": 16.8,
+    "max_ms": 86.6,
+    "p95_ms": 38.5
+  }
+}

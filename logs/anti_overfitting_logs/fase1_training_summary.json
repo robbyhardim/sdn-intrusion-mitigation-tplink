@@ -1,0 +1,26 @@
+{
+  "best_params": {
+    "n_estimators": 100,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": "sqrt",
+    "max_depth": 8
+  },
+  "cv_f1_macro": 73.55,
+  "unregularized_group_split": {
+    "train_f1": 95.31,
+    "test_f1": 78.07,
+    "gap": 17.24
+  },
+  "regularized_rf": {
+    "train_f1": 73.67,
+    "test_f1": 70.13,
+    "gap": 3.54
+  },
+  "regularized_calibrated_rf": {
+    "train_f1": 75.01,
+    "test_f1": 76.32,
+    "gap": -1.31
+  },
+  "elapsed_sec": 95.58
+}
